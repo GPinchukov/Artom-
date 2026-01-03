@@ -1,0 +1,84 @@
+/* --- ULTIMATE MOBILE ADAPTATION (Nostalgic Edition) --- */
+
+@media (max-width: 900px) {
+    .main-grid {
+        grid-template-columns: 1fr;
+        /* Stack everything */
+        padding: 15px;
+        gap: 20px;
+        border-width: 6px;
+        margin-top: 20px;
+    }
+
+    .sidebar-left,
+    .sidebar-right {
+        order: 2;
+        /* Content comes first */
+    }
+
+    .sidebar-left {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .logo-text-nick {
+        font-size: 32px;
+    }
+
+    .folder-tabs {
+        margin-top: 15px;
+        padding: 8px;
+        gap: 5px;
+    }
+
+    .tab {
+        padding: 10px 15px;
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 0 10px;
+    }
+
+    .sidebar-left {
+        grid-template-columns: 1fr;
+    }
+
+    .logo-text-nick {
+        font-size: 28px;
+    }
+
+    /* Game canvases must be responsive */
+    canvas {
+        max-width: 100%;
+        height: auto !important;
+    }
+
+    .game-container {
+        height: auto !important;
+        aspect-ratio: 4 / 3;
+    }
+
+    .footer {
+        padding: 30px 15px;
+        margin-top: 40px;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    /* Tighter home grid */
+    .home-content-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* Fix for specific sections on mobile */
+#main-content-area .box {
+    box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.1);
+}

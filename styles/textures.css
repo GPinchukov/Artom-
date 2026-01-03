@@ -1,0 +1,73 @@
+/* Retro Background Textures */
+
+/* Utility to reset and set base */
+body {
+    background-color: #333;
+    /* Fallback */
+    transition: background 0.5s ease;
+}
+
+/* LIME THEME: 90s Geometric Shapes */
+body.theme-lime {
+    background-color: #bfff00;
+    background-image:
+        radial-gradient(circle at 10% 20%, rgba(0, 0, 0, 0.1) 10%, transparent 10.5%),
+        radial-gradient(circle at 90% 80%, rgba(0, 0, 0, 0.1) 10%, transparent 10.5%),
+        linear-gradient(45deg, rgba(255, 255, 255, 0.2) 25%, transparent 25%, transparent 75%, rgba(255, 255, 255, 0.2) 75%, rgba(255, 255, 255, 0.2));
+    background-size: 100px 100px, 100px 100px, 40px 40px;
+}
+
+/* CYAN THEME: Electric Waves */
+body.theme-cyan {
+    background-color: #00ffff;
+    background-image:
+        repeating-linear-gradient(45deg,
+            transparent,
+            transparent 10px,
+            rgba(0, 136, 170, 0.2) 10px,
+            rgba(0, 136, 170, 0.2) 20px);
+}
+
+/* PURPLE THEME: Checkerboard */
+body.theme-purple {
+    background-color: #aa00ff;
+    background-image:
+        linear-gradient(45deg, rgba(0, 0, 0, 0.1) 25%, transparent 25%, transparent 75%, rgba(0, 0, 0, 0.1) 75%, rgba(0, 0, 0, 0.1)),
+        linear-gradient(45deg, rgba(0, 0, 0, 0.1) 25%, transparent 25%, transparent 75%, rgba(0, 0, 0, 0.1) 75%, rgba(0, 0, 0, 0.1));
+    background-position: 0 0, 20px 20px;
+    background-size: 40px 40px;
+}
+
+/* BLUE THEME: Scanlines */
+body.theme-blue {
+    background-color: #0088ff;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.1) 50%, transparent 50%);
+    background-size: 100% 4px;
+}
+
+/* YELLOW THEME: Polka Dots */
+body.theme-yellow {
+    background-color: #ffee00;
+    background-image: radial-gradient(rgba(0, 0, 0, 0.15) 15%, transparent 16%);
+    background-size: 20px 20px;
+}
+
+/* PINK THEME: Hearts/Stars (Abstracted as crosses) */
+body.theme-pink {
+    background-color: #ff00cc;
+    background-image:
+        radial-gradient(circle, rgba(255, 255, 255, 0.4) 2px, transparent 2.5px),
+        radial-gradient(circle, rgba(255, 255, 255, 0.4) 2px, transparent 2.5px);
+    background-size: 30px 30px;
+    background-position: 0 0, 15px 15px;
+}
+
+/* ORANGE THEME: Diagonal Warning Stripes */
+body.theme-orange {
+    background-color: #ff6600;
+    background-image: repeating-linear-gradient(-45deg,
+            transparent,
+            transparent 20px,
+            rgba(0, 0, 0, 0.1) 20px,
+            rgba(0, 0, 0, 0.1) 40px);
+}

@@ -1,0 +1,24 @@
+<div class="hero-box" style="background: radial-gradient(circle, #00ffff, #0088aa);">
+    <div class="hero-content">
+        <h2> BIRD GAME</h2>
+        <p>Reach 27 points to win the prize!</p>
+    </div>
+</div>
+<div class="game-container"
+    style="position: relative; width: 100%; max-width: 600px; margin: 0 auto; background: #70c5ce; border: 5px solid #000; border-radius: 10px; overflow: hidden; height: 400px;">
+    <canvas id="birdCanvas" width="600" height="400" style="display: block;"></canvas>
+    <div id="game-overlay"
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; background: rgba(0,0,0,0.5); color: #fff; font-family: var(--font-head); display: none;">
+        <h2 id="game-status">GAME OVER</h2>
+        <p id="game-score-result">Score: 0</p>
+        <button class="btn-retro" onclick="startBirdGame()" style="margin-top:10px;">Play
+            Again</button>
+        <div id="victory-letter" style="display: none;">Q</div>
+    </div>
+    <div id="game-start-screen"
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; background: rgba(0,0,0,0.3); color: #fff; font-family: var(--font-head);">
+        <h2>TAP TO START</h2>
+        <p>Space or Click to Jump</p>
+        <button class="btn-retro" onclick="startBirdGame()">START</button>
+    </div>
+</div>

@@ -1,0 +1,30 @@
+:root {
+    /* Extreme Monster Energy Palette (STRICT Green & Black) */
+    --monster-green: #39ff14;
+    --monster-green-dark: #1b7a0a;
+    --monster-green-dim: rgba(57, 255, 20, 0.2);
+    --monster-black: #000000;
+    --monster-dark-gray: #050505;
+    --monster-gray: #111111;
+    --monster-glow: 0 0 15px rgba(57, 255, 20, 0.6);
+    --monster-glow-intense: 0 0 30px rgba(57, 255, 20, 0.9);
+
+    /* Legacy Mapping (all to Green/Black now) */
+    --nick-orange: var(--monster-green);
+    --nick-lime: var(--monster-green);
+    --nick-blue: var(--monster-green);
+    --nick-purple: var(--monster-green);
+    --nick-pink: var(--monster-green);
+    --nick-yellow: var(--monster-green);
+    --nick-cyan: var(--monster-green);
+
+    /* System Colors */
+    --black: #000000;
+    --white: #ffffff;
+    --bg-gray: #0a0a0a;
+
+    --active-theme-color: var(--monster-green);
+
+    --font-head: 'Fredoka One', cursive;
+    --font-body: 'Verdana', sans-serif;
+}

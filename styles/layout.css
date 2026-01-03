@@ -1,0 +1,146 @@
+/* Monster Aggressive Layout */
+
+body {
+    background-color: var(--monster-black);
+    background-image:
+        /* Terminal Scanlines */
+        linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%),
+        /* RGB Pixel Grid */
+        linear-gradient(90deg, rgba(255, 0, 0, 0.01), rgba(0, 255, 0, 0.005), rgba(0, 0, 255, 0.01)),
+        /* Industrial Hexagons */
+        url("data:image/svg+xml,%3Csvg width='60' height='104' viewBox='0 0 60 104' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M60 91.134V104H0V91.134l30-17.32 30 17.32zM30 0l30 17.32V34.64L30 51.96 0 34.64V17.32L30 0z' fill='%231b7a0a' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E"),
+        /* Large Scratch Marks */
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M50,100 Q80,150 60,300 M100,80 Q140,150 120,320 M150,90 Q200,160 180,310' stroke='%2339ff14' stroke-width='4' fill='none' opacity='0.08'/%3E%3C/svg%3E"),
+        /* Depth Shadow */
+        radial-gradient(circle at 50% 50%, rgba(20, 40, 20, 0.4) 0%, #000 100%);
+    background-size: 100% 4px, 3px 100%, 60px 104px, 800px 800px, 100% 100%;
+    background-attachment: fixed;
+    color: var(--monster-green);
+    overflow-x: hidden;
+}
+
+/* Complexity Layer: CRT Vignette */
+body::after {
+    content: " ";
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background: radial-gradient(circle, transparent 50%, rgba(0, 0, 0, 0.4) 100%);
+    pointer-events: none;
+    z-index: 9999;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.main-header {
+    background: #000;
+    border-bottom: 2px solid var(--monster-green);
+    padding: 5px 0;
+    box-shadow: 0 0 20px rgba(57, 255, 20, 0.2);
+    position: relative;
+    z-index: 100;
+    height: 60px;
+    display: flex;
+    align-items: center;
+}
+
+.main-header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+}
+
+.main-logo-hero {
+    height: 250px;
+    width: auto;
+    animation: hero-flicker 10s infinite;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    top: 30px;
+    z-index: 1000;
+    filter: none;
+}
+
+.main-logo-hero:hover {
+    transform: scale(1.05);
+}
+
+@keyframes hero-flicker {
+
+    0%,
+    19.999%,
+    22%,
+    62.999%,
+    64%,
+    64.999%,
+    70%,
+    100% {
+        opacity: 1;
+    }
+
+    20%,
+    21.999%,
+    63%,
+    63.999%,
+    65%,
+    69.999% {
+        opacity: 0.95;
+    }
+}
+
+
+.main-grid {
+    display: grid;
+    grid-template-columns: 240px 1fr 220px;
+    gap: 30px;
+    margin-top: 40px;
+    padding: 40px;
+    background: rgba(0, 0, 0, 0.9);
+    border: 1px solid #222;
+    border-top: 5px solid var(--monster-green);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 1);
+}
+
+.footer {
+    background: #000;
+    border-top: 1px solid #222;
+    padding: 40px 0;
+    text-align: center;
+    color: #444;
+    font-size: 11px;
+    margin-top: 50px;
+}
+
+.footer-links {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.footer-links a {
+    color: var(--monster-green);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 10px;
+    letter-spacing: 1px;
+    opacity: 0.6;
+}
+
+.footer-links a:hover {
+    opacity: 1;
+    text-shadow: 0 0 10px var(--monster-green);
+}

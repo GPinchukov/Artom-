@@ -1,0 +1,351 @@
+/* Monster Industrial Components */
+
+/* Aggressive Tabs */
+.folder-tabs {
+    display: flex;
+    gap: 10px;
+}
+
+.tab {
+    padding: 8px 18px;
+    background: #000;
+    border: 1px solid #333;
+    color: #555;
+    font-family: var(--font-head);
+    font-size: 11px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.19, 1, 0.22, 1);
+    position: relative;
+    clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%);
+    overflow: hidden;
+}
+
+.tab:hover {
+    border-color: var(--monster-green);
+    color: #fff;
+    transform: skewX(-5deg) scale(1.05);
+}
+
+.tab.active {
+    background: var(--monster-green);
+    color: #000;
+    border-color: #fff;
+    box-shadow: 0 0 20px var(--monster-green);
+    transform: translateY(-2px);
+}
+
+.tab::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: 0.5s;
+}
+
+.tab.active::after {
+    animation: shine 2s infinite;
+}
+
+@keyframes shine {
+    0% {
+        left: -100%;
+    }
+
+    100% {
+        left: 100%;
+    }
+}
+
+/* Aggressive Boxes */
+.box {
+    background: var(--monster-dark-gray);
+    border: 1px solid #222;
+    position: relative;
+    margin-bottom: 30px;
+    transition: all 0.3s;
+}
+
+.box::before {
+    content: "";
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    height: 10px;
+    background: var(--monster-green);
+    clip-path: polygon(0 0, 100% 0, 100% 30%, 0 100%);
+    opacity: 0.8;
+}
+
+.box:hover {
+    border-color: var(--monster-green);
+    box-shadow: 0 0 30px rgba(57, 255, 20, 0.1);
+}
+
+.box-header {
+    background: #000;
+    padding: 10px 15px;
+    color: var(--monster-green);
+    font-family: var(--font-head);
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #222;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+}
+
+.box-header::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 4px;
+    height: 100%;
+    background: var(--monster-green);
+    box-shadow: 0 0 10px var(--monster-green);
+}
+
+.box-header::after {
+    content: " [ STATUS: ACTIVE ] ";
+    font-size: 8px;
+    opacity: 0.7;
+    font-family: 'Verdana';
+    letter-spacing: 1px;
+    animation: blink 1s steps(2) infinite;
+}
+
+@keyframes blink {
+    to {
+        opacity: 0.1;
+    }
+}
+
+.box-body {
+    padding: 15px;
+    color: #666;
+    font-size: 11px;
+    background-image:
+        radial-gradient(var(--monster-green-dim) 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+/* Hardcore Button */
+.btn-retro {
+    background: #000;
+    color: var(--monster-green);
+    border: 2px solid var(--monster-green);
+    padding: 8px 15px;
+    font-family: var(--font-head);
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s;
+    border-radius: 0;
+}
+
+.btn-retro:hover {
+    background: var(--monster-green);
+    color: #000;
+    box-shadow: 0 0 20px var(--monster-green);
+}
+
+.btn-retro:active {
+    transform: scale(0.95);
+}
+
+/* Industrial Decorations */
+.tech-corner {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--monster-green);
+    pointer-events: none;
+}
+
+.top-left {
+    top: -5px;
+    left: -5px;
+    border-right: 0;
+    border-bottom: 0;
+}
+
+.top-right {
+    top: -5px;
+    right: -5px;
+    border-left: 0;
+    border-bottom: 0;
+}
+
+.bottom-left {
+    bottom: -5px;
+    left: -5px;
+    border-right: 0;
+    border-top: 0;
+}
+
+.bottom-right {
+    bottom: -5px;
+    right: -5px;
+    border-left: 0;
+    border-top: 0;
+}
+
+/* Animations */
+/* Digital Noise / Scanline Animation */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.1) 50%),
+        linear-gradient(90deg, rgba(255, 0, 0, 0.05), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.05));
+    background-size: 100% 2px, 3px 100%;
+    pointer-events: none;
+    z-index: 10000;
+    opacity: 0.1;
+    animation: scanline-move 10s linear infinite;
+}
+
+@keyframes scanline-move {
+    0% {
+        transform: translateY(100%);
+    }
+
+    100% {
+        transform: translateY(-100%);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 0.8;
+        filter: brightness(1);
+    }
+
+    100% {
+        opacity: 1;
+        filter: brightness(1.2);
+    }
+}
+
+/* Advanced CSS Planet */
+.planet-container {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    margin: 0 auto;
+    perspective: 1000px;
+}
+
+.planet {
+    width: 60px;
+    height: 60px;
+    background: #000;
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    overflow: hidden;
+    box-shadow:
+        inset -10px -10px 20px rgba(0, 0, 0, 0.8),
+        inset 5px 5px 15px rgba(57, 255, 20, 0.4),
+        0 0 30px rgba(57, 255, 20, 0.2);
+    border: 1px solid rgba(57, 255, 20, 0.3);
+}
+
+.planet-surface {
+    width: 200%;
+    height: 100%;
+    background: repeating-linear-gradient(90deg,
+            #000 0%,
+            #050505 10%,
+            var(--monster-green-dark) 20%,
+            #000 30%,
+            #0a0a0a 40%,
+            var(--monster-green) 50%,
+            #000 60%);
+    opacity: 0.6;
+    animation: rotate-planet 10s linear infinite;
+    filter: blur(2px);
+}
+
+@keyframes rotate-planet {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.planet-ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100px;
+    height: 20px;
+    border: 2px solid var(--monster-green-dim);
+    border-radius: 50%;
+    transform: translate(-50%, -50%) rotateX(75deg);
+    animation: rotate-ring 15s linear infinite;
+    box-shadow: 0 0 10px var(--monster-green-dim);
+}
+
+@keyframes rotate-ring {
+    0% {
+        transform: translate(-50%, -50%) rotateX(75deg) rotateZ(0deg);
+    }
+
+    100% {
+        transform: translate(-50%, -50%) rotateX(75deg) rotateZ(360deg);
+    }
+}
+
+/* Industrial HUD Decorative Frames */
+.hud-line {
+    position: absolute;
+    background: var(--monster-green);
+    opacity: 0.3;
+}
+
+.hud-h {
+    height: 1px;
+    width: 100%;
+}
+
+.hud-v {
+    width: 1px;
+    height: 100%;
+}
+
+/* Custom Scrollbar for Monster Style */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #000;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--monster-green-dark);
+    border: 1px solid #000;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--monster-green);
+}

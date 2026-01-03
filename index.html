@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>MONSTER PORTAL - XT SYSTEM</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Verdana:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="main-header-content">
+                <div class="logo-area">
+                    <img src="IMG/logo.png" alt="MONSTER LOGO" class="main-logo-hero">
+                </div>
+
+                <div class="folder-tabs">
+                    <div class="tab active" onclick="selectTab(this, 'home')" data-i18n="nav_home">ROOT</div>
+                    <div class="tab" onclick="selectTab(this, 'birdgame')" data-i18n="bird_title">AVIARY</div>
+                    <div class="tab" onclick="selectTab(this, 'jumpman')" data-i18n="jump_title">KINETIC</div>
+                    <div class="tab" onclick="selectTab(this, 'music')" data-i18n="nav_music">SONIC</div>
+                    <div class="tab" onclick="selectTab(this, 'gift')" data-i18n="nav_gift">VAULT</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container main-content-wrapper">
+        <main class="main-grid">
+            <aside class="sidebar-left">
+                <div class="box">
+                    <div class="tech-corner top-left"></div>
+                    <div class="tech-corner top-right"></div>
+                    <div class="tech-corner bottom-left"></div>
+                    <div class="tech-corner bottom-right"></div>
+                    <div class="box-header">DATA POLL</div>
+                    <div class="box-body" id="poll-body" style="background: rgba(57, 255, 20, 0.02);">
+                        <p style="font-weight:bold; font-size:11px; color: var(--monster-green);">SELECT PREFERRED
+                            INTERFACE:</p>
+                        <form id="poll-form" style="font-size:10px; margin-top:10px; color: #fff;">
+                            <label><input type="radio" name="p" value="bird"> AVIARY_PROX</label><br>
+                            <label><input type="radio" name="p" value="jump"> KINETIC_PROX</label><br>
+                            <label><input type="radio" name="p" value="music"> SONIC_PROX</label>
+                            <button type="button" class="btn-retro"
+                                style="margin-top: 20px; width: 100%; font-size: 10px;"
+                                onclick="castVote()">SUBMIT_DATA</button>
+                        </form>
+                        <div id="poll-thanks" style="display: none; text-align: center; padding: 20px;">
+                            <div style="font-size: 30px; animation: pulse 0.5s infinite alternate;">⚡</div>
+                            <p
+                                style="color: var(--monster-green); font-weight: bold; margin-top: 10px; letter-spacing: 2px;">
+                                DATA_LOGGED</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="tech-corner top-left"></div>
+                    <div class="tech-corner top-right"></div>
+                    <div class="box-header">SYSTEM_RECORDS</div>
+                    <div class="box-body" style="text-align: center;">
+                        <p
+                            style="font-size: 18px; font-weight: bold; margin: 0; color: #fff; text-shadow: 0 0 10px var(--monster-green);">
+                            999 9999 999</p>
+                        <p
+                            style="font-size: 9px; color: #fff; margin-top: 5px; letter-spacing: 3px; border-top: 1px solid #111; padding-top: 5px;">
+                            USER_ID: GLEB_P</p>
+                    </div>
+                </div>
+            </aside>
+
+            <section class="content-center">
+                <div id="main-content-area">
+                    <!-- Dynamic Content -->
+                </div>
+            </section>
+
+            <aside class="sidebar-right">
+                <div class="box">
+                    <div class="tech-corner bottom-left"></div>
+                    <div class="tech-corner bottom-right"></div>
+                    <div class="box-header" style="color: #666; font-size: 10px;">COMMERCIAL_INTERFERENCE</div>
+                    <div class="box-body"
+                        style="text-align: center; background: #000; padding: 0; position: relative; overflow: hidden; height: 250px;">
+                        <a href="https://www.monsterenergy.com" target="_blank"
+                            style="text-decoration: none; display: block; height: 100%; width: 100%;">
+                            <div
+                                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: url('add.png') center/cover no-repeat; opacity: 0.3; filter: grayscale(100%) brightness(0.5);">
+                            </div>
+
+                            <div
+                                style="position: relative; z-index: 2; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 10px;">
+                                <img src="IMG/monster.png"
+                                    style="width: 130px; height: auto; filter: drop-shadow(0 0 20px var(--monster-green)); animation: float 4s infinite ease-in-out;">
+                                <p
+                                    style="color: var(--monster-green); font-family: var(--font-head); font-size: 14px; margin-top: 20px; text-transform: uppercase; text-shadow: 0 0 10px #000; letter-spacing: 2px;">
+                                    OVERRIDE LIMITS</p>
+                                <div class="btn-retro"
+                                    style="background: var(--monster-green); color: #000; font-size: 9px; margin-top: 15px; padding: 8px 20px; box-shadow: 0 0 15px var(--monster-green);">
+                                    ACCESS_NOW</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="tech-corner top-left"></div>
+                    <div class="tech-corner top-right"></div>
+                    <div class="tech-corner bottom-left"></div>
+                    <div class="tech-corner bottom-right"></div>
+                    <div class="box-header">GEOLOCATION_DATA</div>
+                    <div id="weather-info" class="box-body" style="text-align: center; padding-top: 10px;">
+                        <span style="font-size: 40px; filter: grayscale(100%);">🌐</span>
+                        <p style="font-weight:bold; color: #fff; font-size: 10px; margin-top: 10px;">
+                            FETCHING_COORDINATES...</p>
+                    </div>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="#">ENCRYPTION_DOCS</a>
+                <a href="#">SYSTEM_TERMS</a>
+                <a href="#">DISTRIBUTION</a>
+                <a href="#">UPLINK</a>
+            </div>
+            <p>&copy; 2026 MONSTER_PORTAL_XT. UNLEASH THE BEAST.</p>
+        </div>
+    </footer>
+
+    <script src="sections/home.js"></script>
+    <script src="sections/birdgame.js"></script>
+    <script src="sections/jumpman.js"></script>
+    <script src="sections/music.js"></script>
+    <script src="sections/gift.js"></script>
+    <script src="js/birdgame.js"></script>
+    <script src="js/jumpman.js"></script>
+    <script src="js/musicquiz.js"></script>
+    <script src="js/translations.js"></script>
+    <script src="js/logic.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
